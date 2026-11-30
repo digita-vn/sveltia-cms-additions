@@ -1,6 +1,6 @@
 {
   "name": "sveltia-cms-additions",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "private": true,
   "description": "Deployment of Sveltia CMS Additions on Cloudflare Workers",
   "license": "MIT",
